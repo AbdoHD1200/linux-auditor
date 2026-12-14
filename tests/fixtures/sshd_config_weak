@@ -1,0 +1,6 @@
+# Weak SSH server configuration used by the tests.
+PermitRootLogin yes
+PasswordAuthentication yes
+PermitEmptyPasswords yes
+X11Forwarding yes
+MaxAuthTries 10

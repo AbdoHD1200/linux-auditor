@@ -1,0 +1,10 @@
+# Hardened SSH server configuration used by the tests.
+Port 22
+ListenAddress 0.0.0.0
+
+PermitRootLogin no  # root cannot log in directly
+PasswordAuthentication no
+PermitEmptyPasswords no
+X11Forwarding no
+MaxAuthTries 3
+AllowUsers deploy

@@ -1,0 +1,11 @@
+# The weak value comes first, so the later strong value must be ignored.
+PermitRootLogin yes
+PermitRootLogin no
+PasswordAuthentication yes
+PasswordAuthentication no
+PermitEmptyPasswords yes
+PermitEmptyPasswords no
+X11Forwarding yes
+X11Forwarding no
+MaxAuthTries 9
+MaxAuthTries 1
